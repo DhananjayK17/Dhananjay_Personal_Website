@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.env
+database/contact_submissions.csv
+database/contact_submissions.xlsx
+*.pyc
+database/*.csv
+database/*.xlsx
+database/*.txt
+.vscode/
+# Logs
+*.log
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
